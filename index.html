@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Animated awareness website for InAmigos Foundation" />
+  <title>InAmigos Foundation | Be The Change</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-badge">IA</span>
+      <span class="logo-name">InAmigos</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#impact">Impact</a>
+      <a href="#join">Join Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="animated-bg">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+        <span class="grid-lines"></span>
+      </div>
+
+      <div class="hero-content reveal">
+        <p class="script-text">Together for a better tomorrow</p>
+        <h1>
+          <span>BE</span>
+          <span>THE</span>
+          <span class="outline-text">CHANGE</span>
+        </h1>
+        <p class="hero-copy">
+          InAmigos Foundation creates meaningful social impact through education,
+          hunger relief, women empowerment, animal welfare, environmental action
+          and youth development.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn neon-btn">Explore Projects</a>
+          <a href="#join" class="btn glass-btn">Become a Volunteer</a>
+        </div>
+
+        <div class="scroll-text">Scroll to explore ↓</div>
+      </div>
+
+      <div class="hero-card-wrap reveal">
+        <div class="hero-card tilt-card">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1200&q=85" alt="Volunteers supporting a community">
+          <div class="hero-card-overlay">
+            <span>Community</span>
+            <strong>Powered by people</strong>
+          </div>
+        </div>
+        <div class="floating-pill pill-one">50K+ lives touched</div>
+        <div class="floating-pill pill-two">900+ girls empowered</div>
+      </div>
+    </section>
+
+    <section class="marquee">
+      <div class="marquee-track">
+        <span>#InAmigos</span><span>Education</span><span>Empowerment</span><span>Animal Welfare</span><span>Environment</span><span>Youth Development</span>
+        <span>#InAmigos</span><span>Education</span><span>Empowerment</span><span>Animal Welfare</span><span>Environment</span><span>Youth Development</span>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-glow glow-left"></div>
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="image-stack">
+            <img class="img-main" src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1000&q=85" alt="Child smiling">
+            <img class="img-small" src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=700&q=85" alt="Volunteers working">
+            <div class="rotating-badge">ACT • INSPIRE • IMPACT •</div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">Who we are</p>
+          <h2>Compassion with <span>purpose.</span></h2>
+          <p>
+            InAmigos Foundation is a nonprofit organisation that connects
+            volunteers, students and professionals with projects designed to
+            improve real lives.
+          </p>
+          <p>
+            Its work focuses on dignity, opportunity, kindness and sustainable
+            action—helping communities grow stronger together.
+          </p>
+
+          <div class="feature-list">
+            <div><span>01</span><p><strong>Community First</strong><br>Projects built around real needs.</p></div>
+            <div><span>02</span><p><strong>Volunteer Driven</strong><br>Young people creating visible change.</p></div>
+            <div><span>03</span><p><strong>Long-Term Impact</strong><br>Awareness beyond one-time campaigns.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-glow glow-right"></div>
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Our projects</p>
+          <h2>Ideas that move <span>people.</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal tilt-card">
+            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=85" alt="Food donation">
+            <div class="card-content">
+              <span class="project-no">01</span>
+              <h3>Project SEVA</h3>
+              <p>Food, clothing and essential assistance for communities in need.</p>
+              <div class="tag">50,000+ meals and items</div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Children studying">
+            <div class="card-content">
+              <span class="project-no">02</span>
+              <h3>Bachpanshala</h3>
+              <p>Education, digital learning and life skills for underprivileged children.</p>
+              <div class="tag">Learning without limits</div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?auto=format&fit=crop&w=900&q=85" alt="Animal welfare">
+            <div class="card-content">
+              <span class="project-no">03</span>
+              <h3>Project JEEV</h3>
+              <p>Feeding, caring for and protecting stray animals with compassion.</p>
+              <div class="tag">50+ animals fed daily</div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=85" alt="Women empowerment">
+            <div class="card-content">
+              <span class="project-no">04</span>
+              <h3>Project UDAAN</h3>
+              <p>Mentorship, education and skills for women and girls.</p>
+              <div class="tag">900+ girls empowered</div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=85" alt="Environment project">
+            <div class="card-content">
+              <span class="project-no">05</span>
+              <h3>Project PRAKRITI</h3>
+              <p>Tree plantation, sustainability and environmental awareness.</p>
+              <div class="tag">20,000+ saplings planted</div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt-card">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Youth development">
+            <div class="card-content">
+              <span class="project-no">06</span>
+              <h3>Project VIKAS</h3>
+              <p>Internships, mentorship and practical skills for young people.</p>
+              <div class="tag">Building future-ready youth</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact section" id="impact">
+      <div class="container">
+        <div class="impact-heading reveal">
+          <p class="eyebrow">Real impact</p>
+          <h2>Numbers that tell a <span>story.</span></h2>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <strong class="counter" data-target="50000">0</strong>
+            <span>Meals and support items</span>
+          </div>
+          <div class="stat reveal">
+            <strong class="counter" data-target="20000">0</strong>
+            <span>Saplings planted</span>
+          </div>
+          <div class="stat reveal">
+            <strong class="counter" data-target="900">0</strong>
+            <span>Girls empowered</span>
+          </div>
+          <div class="stat reveal">
+            <strong class="counter" data-target="50">0</strong>
+            <span>Animals fed daily</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="join section" id="join">
+      <div class="join-box reveal">
+        <div class="join-overlay"></div>
+        <div class="join-content">
+          <p class="script-text">Your action matters</p>
+          <h2>Become an Amigo.</h2>
+          <p>
+            Volunteer your time, contribute your skills, spread awareness or
+            support an initiative. Every small action can create a larger ripple.
+          </p>
+          <div class="hero-actions">
+            <a href="https://inamigosfoundation.org.in/volunteers" target="_blank" rel="noopener" class="btn neon-btn">Join as Volunteer</a>
+            <a href="https://inamigosfoundation.org.in/contact" target="_blank" rel="noopener" class="btn glass-btn">Contact Foundation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>InAmigos Foundation Awareness Page</strong>
+      <p>#InAmigos &nbsp; #VolunteerForChange &nbsp; #SocialImpact</p>
+    </div>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
